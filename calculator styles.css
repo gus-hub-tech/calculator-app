@@ -1,0 +1,118 @@
+/* Center the calculator on the page */
+body {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Calculator container */
+table {
+    background: #222;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    min-width: 340px;
+    border: none;
+}
+
+/* Display styling */
+#inputBox {
+    width: 100%;
+    font-size: 3rem;
+    padding: 18px 18px 10px 0;
+    border-radius: 0;
+    border: none;
+    background: #444;
+    color: #fff;
+    text-align: right;
+    box-sizing: border-box;
+    margin-bottom: 0;
+    outline: none;
+    letter-spacing: 2px;
+    height: 60px;
+    font-family: 'Segoe UI Mono', 'Consolas', monospace;
+}
+
+/* Button base style */
+td {
+    background: #666;
+    color: #fff;
+    font-size: 2rem;
+    text-align: center;
+    padding: 0;
+    border-radius: 0;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s, color 0.15s;
+    width: 80px;
+    height: 60px;
+    font-weight: 400;
+    border: 1px solid #222;
+}
+
+td:hover {
+    background: #888;
+}
+
+/* Operator buttons (+, -, x, /) */
+td[onClick*="operatorBtnPressed"] {
+    background: #ff9900;
+    color: #fff;
+    font-weight: bold;
+    border: 1px solid #222;
+}
+
+td[onClick*="operatorBtnPressed"]:hover {
+    background: #ffb84d;
+}
+
+/* Equals button (=) */
+td[onClick*="equalsBtnPressed"] {
+    background: #ff9900;
+    color: #fff;
+    font-weight: bold;
+    font-size: 2rem;
+    border-radius: 0;
+    border: 1px solid #222;
+    height: 60px;
+    letter-spacing: 1px;
+}
+
+td[onClick*="equalsBtnPressed"]:hover {
+    background: #ffb84d;
+}
+
+/* AC button */
+td[onClick*="clearInput"] {
+    background: #666;
+    color: #fff;
+    font-weight: bold;
+    border: 1px solid #222;
+}
+
+td[onClick*="clearInput"]:hover {
+    background: #888;
+}
+
+/* Zero button (wide) */
+td[colspan="2"] {
+    border-radius: 0;
+    text-align: left;
+    padding-left: 32px;
+    width: 160px;
+    background: #666;
+    font-size: 2rem;
+    font-weight: 400;
+    border: 1px solid #222;
+}
+
+/* Remove border from table */
+table[border] {
+    border: none !important;
+}
