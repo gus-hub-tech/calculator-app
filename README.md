@@ -103,4 +103,6 @@ Compatible with all modern web browsers including:
 - Implement error handling for division by zero
 
 ## Demo
+https://github.com/user-attachments/assets/1f25d9e4-e921-4849-a078-32561accd892
+
 
